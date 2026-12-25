@@ -1,0 +1,18 @@
+# Use 64-bit Python 3.12. Only the CPU build of XGBoost is needed.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+xgboost-cpu==3.0.4; sys_platform != "darwin"
+xgboost==3.0.4; sys_platform == "darwin"
+shap==0.48.0
+numba==0.61.2
+joblib==1.5.2
+threadpoolctl==3.6.0
+streamlit==1.50.0
+plotly==6.3.1
+fastapi==0.119.1
+pydantic==2.12.3
+uvicorn==0.38.0
+httpx==0.28.1
+pytest==8.4.2

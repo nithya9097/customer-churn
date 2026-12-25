@@ -1,0 +1,6 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,PaperlessBilling,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies
+9237-HQITU,2,70.7,151.65,Month-to-month,Electronic check,Yes,Yes,No,Fiber optic,No,No,No,No,No,No
+8091-TTVAX,58,100.35,5681.1,One year,Credit card (automatic),No,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes
+3655-SNQYZ,69,113.25,7895.15,Two year,Credit card (automatic),No,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes
+9763-GRSKD,13,49.95,587.45,Month-to-month,Mailed check,Yes,Yes,No,DSL,Yes,No,No,No,No,No
+1452-KIOVK,22,89.1,1949.4,Month-to-month,Credit card (automatic),Yes,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No
